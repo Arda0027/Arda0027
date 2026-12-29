@@ -1,16 +1,49 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Arda0027/Arda0027** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Arda (`Arda0027`) 👋
 
-Here are some ideas to get you started:
+**Software Developer | .NET & Python | Windows Utilities & Backend Architecture**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building clean N-Tier backend systems, native Windows desktop utilities, and security/SOC tooling.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Arda0027-181717?style=for-the-badge&logo=github)](https://github.com/Arda0027)
+
+</div>
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET 8](https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[LibraryAutomation](https://github.com/Arda0027/LibraryAutomation)** | Full-stack Library Management System built with N-Tier Architecture, EF Core migrations, Swagger UI, and Docker Compose. | `.NET 8`, `C#`, `EF Core`, `Docker`, `SQLite` |
+| **[PixelPerch-Win11](https://github.com/Arda0027/PixelPerch-Win11)** | Dynamic Island-inspired always-on-top Windows 11 desktop utility featuring clipboard history, quick calculator, file shelf, tasks, and system monitor. | `Python`, `PyQt6`, `psutil` |
+| **[sentinel-siem](https://github.com/Arda0027/sentinel-siem)** | Windows 11 Mini SIEM & SOC Platform using real Windows Event Logs. | `Python`, `Windows Event Logs` |
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Arda0027&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Arda0027&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
