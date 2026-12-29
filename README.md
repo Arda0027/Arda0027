@@ -19,8 +19,10 @@ Building clean N-Tier backend systems, native Windows desktop utilities, and sec
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET 8](https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
@@ -38,6 +40,11 @@ Building clean N-Tier backend systems, native Windows desktop utilities, and sec
 | **[PixelPerch-Win11](https://github.com/Arda0027/PixelPerch-Win11)** | Dynamic Island-inspired always-on-top Windows 11 desktop utility featuring clipboard history, quick calculator, file shelf, tasks, and system monitor. | `Python`, `PyQt6`, `psutil` |
 | **[sentinel-siem](https://github.com/Arda0027/sentinel-siem)** | Windows 11 Mini SIEM & SOC Platform using real Windows Event Logs. | `Python`, `Windows Event Logs` |
 | **[parmak-izi-yoklama](https://github.com/Arda0027/parmak-izi-yoklama)** | ESP32 + R307 fingerprint attendance system with a Flask web management panel, live screen, reports, and device simulator. | `Python`, `Flask`, `SQLAlchemy`, `ESP32` |
+| **[ai-mcp-ui-server](https://github.com/Arda0027/ai-mcp-ui-server)** | TypeScript MCP UI Hub Server with interactive tool UIs and smoke tests. | `TypeScript`, `Node.js`, `MCP` |
+| **[ai-unified-backend](https://github.com/Arda0027/ai-unified-backend)** | Go-based unified AI backend with embedded web panel, MCP server, and SQLite store. | `Go`, `MCP`, `SQLite` |
+| **[ai-game-agent](https://github.com/Arda0027/ai-game-agent)** | Modular Python computer vision & humanized game automation agent with hotkeys. | `Python`, `OpenCV`, `mss` |
+| **[local-recall](https://github.com/Arda0027/local-recall)** | Local Recall AI desktop application built with React, TypeScript, and Tauri. | `TypeScript`, `React`, `Tauri` |
+| **[mem-forensics-mcp](https://github.com/Arda0027/mem-forensics-mcp)** | Go Memory Forensics MCP Server for process & memory analysis. | `Go`, `MCP`, `Forensics` |
 
 ---
 
