@@ -20,6 +20,7 @@ Building clean N-Tier backend systems, native Windows desktop utilities, and sec
 ![.NET 8](https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
@@ -36,6 +37,7 @@ Building clean N-Tier backend systems, native Windows desktop utilities, and sec
 | **[LibraryAutomation](https://github.com/Arda0027/LibraryAutomation)** | Full-stack Library Management System built with N-Tier Architecture, EF Core migrations, Swagger UI, and Docker Compose. | `.NET 8`, `C#`, `EF Core`, `Docker`, `SQLite` |
 | **[PixelPerch-Win11](https://github.com/Arda0027/PixelPerch-Win11)** | Dynamic Island-inspired always-on-top Windows 11 desktop utility featuring clipboard history, quick calculator, file shelf, tasks, and system monitor. | `Python`, `PyQt6`, `psutil` |
 | **[sentinel-siem](https://github.com/Arda0027/sentinel-siem)** | Windows 11 Mini SIEM & SOC Platform using real Windows Event Logs. | `Python`, `Windows Event Logs` |
+| **[parmak-izi-yoklama](https://github.com/Arda0027/parmak-izi-yoklama)** | ESP32 + R307 fingerprint attendance system with a Flask web management panel, live screen, reports, and device simulator. | `Python`, `Flask`, `SQLAlchemy`, `ESP32` |
 
 ---
 
