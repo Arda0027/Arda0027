@@ -46,6 +46,8 @@ Building clean N-Tier backend systems, native Windows desktop utilities, and sec
 | **[local-recall](https://github.com/Arda0027/local-recall)** | Local Recall AI desktop application built with React, TypeScript, and Tauri. | `TypeScript`, `React`, `Tauri` |
 | **[mem-forensics-mcp](https://github.com/Arda0027/mem-forensics-mcp)** | Go Memory Forensics MCP Server for process & memory analysis. | `Go`, `MCP`, `Forensics` |
 | **[wtf-cli](https://github.com/Arda0027/wtf-cli)** | WTF-CLI Terminal Copilot — Go AI developer CLI & terminal assistant with plugin system and TUI. | `Go`, `CLI`, `AI` |
+| **[repogym](https://github.com/Arda0027/repogym)** | RepoGym AI Benchmark Platform — Harvests real Git/GitHub bug fixes into coding agent benchmark tasks. | `Python`, `uv`, `MCP`, `Docker` |
+| **[proofpr](https://github.com/Arda0027/proofpr)** | ProofPR — Strict TypeScript pnpm monorepo for PR verification, AST analysis, and proof workflows. | `TypeScript`, `pnpm`, `MCP`, `GitHub Actions` |
 
 ---
 
