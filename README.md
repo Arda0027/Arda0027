@@ -45,6 +45,7 @@ Building clean N-Tier backend systems, native Windows desktop utilities, and sec
 | **[ai-game-agent](https://github.com/Arda0027/ai-game-agent)** | Modular Python computer vision & humanized game automation agent with hotkeys. | `Python`, `OpenCV`, `mss` |
 | **[local-recall](https://github.com/Arda0027/local-recall)** | Local Recall AI desktop application built with React, TypeScript, and Tauri. | `TypeScript`, `React`, `Tauri` |
 | **[mem-forensics-mcp](https://github.com/Arda0027/mem-forensics-mcp)** | Go Memory Forensics MCP Server for process & memory analysis. | `Go`, `MCP`, `Forensics` |
+| **[wtf-cli](https://github.com/Arda0027/wtf-cli)** | WTF-CLI Terminal Copilot — Go AI developer CLI & terminal assistant with plugin system and TUI. | `Go`, `CLI`, `AI` |
 
 ---
 
